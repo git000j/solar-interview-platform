@@ -1,0 +1,121 @@
+.interview-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e3a5f, #f97316);
+  padding: 20px;
+}
+
+.interview-box {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 650px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.interview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #1e3a5f;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #f97316;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+.progress-text {
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+.question-box {
+  background: #f0f4f8;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  border-left: 4px solid #f97316;
+}
+
+.question-box h3 {
+  color: #1e3a5f;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.interview-box textarea {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 15px;
+  resize: vertical;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.interview-box textarea:focus {
+  border-color: #f97316;
+}
+
+.interview-box button {
+  width: 100%;
+  padding: 14px;
+  background: #f97316;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.interview-box button:hover {
+  background: #ea580c;
+}
+
+.interview-box button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.loading-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e3a5f, #f97316);
+  color: white;
+  font-size: 18px;
+  gap: 20px;
+}
+
+.spinner {
+  width: 60px;
+  height: 60px;
+  border: 6px solid rgba(255,255,255,0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

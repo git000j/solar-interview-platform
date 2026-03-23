@@ -1,0 +1,152 @@
+.result-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1e3a5f, #f97316);
+  padding: 20px;
+}
+
+.result-box {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 650px;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.2);
+}
+
+.result-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.result-header span {
+  font-size: 50px;
+}
+
+.result-header h1 {
+  color: #1e3a5f;
+  font-size: 26px;
+  margin: 10px 0 5px;
+}
+
+.result-header p {
+  color: #64748b;
+}
+
+.score-circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 8px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 25px;
+}
+
+.score-number {
+  font-size: 42px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.score-total {
+  font-size: 16px;
+  color: #64748b;
+}
+
+.score-grade {
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 4px;
+}
+
+.success-msg {
+  background: #dcfce7;
+  color: #166534;
+  padding: 14px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.fail-msg {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 14px;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.answers-list h3 {
+  color: #1e3a5f;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.answer-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.q-text {
+  font-weight: 600;
+  color: #1e3a5f;
+  margin-bottom: 8px;
+}
+
+.your-ans {
+  color: #334155;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.correct-ans {
+  color: #22c55e;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.feedback {
+  color: #f97316;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.mark-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: #1e3a5f;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.result-box button {
+  width: 100%;
+  padding: 14px;
+  background: #f97316;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.result-box button:hover {
+  background: #ea580c;
+}
