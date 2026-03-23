@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/solar-interview-platform/static/css/main.3794f03b.css",
+    "main.js": "/solar-interview-platform/static/js/main.357c2d91.js",
+    "index.html": "/solar-interview-platform/index.html",
+    "main.3794f03b.css.map": "/solar-interview-platform/static/css/main.3794f03b.css.map",
+    "main.357c2d91.js.map": "/solar-interview-platform/static/js/main.357c2d91.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3794f03b.css",
+    "static/js/main.357c2d91.js"
+  ]
+}
